@@ -43,7 +43,7 @@ export default function Categories() {
     setCategories(data);
   };
 
-  // Assign color classes based on category type
+
   const typeColors = {
     expense: "bg-red-100 text-red-700",
     income: "bg-green-100 text-green-700",
